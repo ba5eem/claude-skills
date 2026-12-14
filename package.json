@@ -1,9 +1,10 @@
 {
-  "name": "@baseem/claude-skills",
+  "name": "engagement-audit",
   "version": "1.0.0",
-  "description": "Claude Code skills, installable with npx",
+  "description": "Claude Code skill to audit apps and websites against six habit-forming UX principles",
+  "author": "ba5eem",
   "bin": {
-    "claude-skills": "bin/cli.js"
+    "engagement-audit": "bin/cli.js"
   },
   "files": [
     "bin",

@@ -1,24 +1,24 @@
-# claude-skills
+# engagement-audit
 
-Skills for [Claude Code](https://docs.claude.com/en/docs/claude-code/skills), installable with one command.
+A [Claude Code](https://docs.claude.com/en/docs/claude-code/skills) skill for auditing apps and websites against six habit-forming UX principles, installable with one command.
 
 ## Install
 
 ```bash
-# Install all skills globally (~/.claude/skills)
-npx @baseem/claude-skills
+# Install globally (~/.claude/skills)
+npx engagement-audit
 
-# Install one skill into the current project (./.claude/skills)
-npx @baseem/claude-skills install engagement-audit --project
+# Install into the current project (./.claude/skills)
+npx engagement-audit install engagement-audit --project
 
 # List available skills
-npx @baseem/claude-skills list
+npx engagement-audit list
 ```
 
 Options: `--project` / `-p`, `--global` / `-g` (default), `--dir <path>`, `--force` / `-f`.
-Uninstall with `npx @baseem/claude-skills uninstall engagement-audit`.
+Uninstall with `npx engagement-audit uninstall engagement-audit`.
 
-Restart Claude Code after installing so it picks up the new skills.
+Restart Claude Code after installing (or run `/engagement-audit` in a new session).
 
 ## Skills
 
