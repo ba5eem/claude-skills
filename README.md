@@ -6,17 +6,19 @@ Skills for [Claude Code](https://docs.claude.com/en/docs/claude-code/skills), in
 
 ```bash
 # Install all skills globally (~/.claude/skills)
-npx github:ba5eem/claude-skills
+npx --allow-git=all github:ba5eem/claude-skills
 
 # Install one skill into the current project (./.claude/skills)
-npx github:ba5eem/claude-skills install engagement-audit --project
+npx --allow-git=all github:ba5eem/claude-skills install engagement-audit --project
 
 # List available skills
-npx github:ba5eem/claude-skills list
+npx --allow-git=all github:ba5eem/claude-skills list
 ```
 
+> `--allow-git=all` is required on npm 12+, which blocks git-hosted packages by default. Older npm versions ignore it.
+
 Options: `--project` / `-p`, `--global` / `-g` (default), `--dir <path>`, `--force` / `-f`.
-Uninstall with `npx github:ba5eem/claude-skills uninstall engagement-audit`.
+Uninstall with `npx --allow-git=all github:ba5eem/claude-skills uninstall engagement-audit`.
 
 Restart Claude Code after installing so it picks up the new skills.
 

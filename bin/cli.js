@@ -28,7 +28,7 @@ function help() {
   console.log(`${pkg.name} v${pkg.version}
 
 Usage:
-  npx github:ba5eem/claude-skills [command] [skills...] [options]
+  npx --allow-git=all github:ba5eem/claude-skills [command] [skills...] [options]
 
 Commands:
   install [skills...]   Install skills (default command; installs all if none given)
@@ -44,9 +44,9 @@ Options:
   -v, --version         Show version
 
 Examples:
-  npx github:ba5eem/claude-skills
-  npx github:ba5eem/claude-skills install engagement-audit --project
-  npx github:ba5eem/claude-skills list`);
+  npx --allow-git=all github:ba5eem/claude-skills
+  npx --allow-git=all github:ba5eem/claude-skills install engagement-audit --project
+  npx --allow-git=all github:ba5eem/claude-skills list`);
 }
 
 function parseArgs(argv) {
