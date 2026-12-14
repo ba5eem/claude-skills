@@ -1,0 +1,26 @@
+{
+  "name": "@ba5eem/claude-skills",
+  "version": "1.0.0",
+  "description": "Claude Code skills, installable with npx",
+  "bin": {
+    "claude-skills": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=16.7"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "agent-skills",
+    "ux-audit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ba5eem/claude-skills.git"
+  }
+}
