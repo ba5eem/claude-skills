@@ -1,5 +1,5 @@
 {
-  "name": "@ba5eem/claude-skills",
+  "name": "@baseem/claude-skills",
   "version": "1.0.0",
   "description": "Claude Code skills, installable with npx",
   "bin": {

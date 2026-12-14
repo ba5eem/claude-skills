@@ -6,17 +6,17 @@ Skills for [Claude Code](https://docs.claude.com/en/docs/claude-code/skills), in
 
 ```bash
 # Install all skills globally (~/.claude/skills)
-npx @ba5eem/claude-skills
+npx @baseem/claude-skills
 
 # Install one skill into the current project (./.claude/skills)
-npx @ba5eem/claude-skills install engagement-audit --project
+npx @baseem/claude-skills install engagement-audit --project
 
 # List available skills
-npx @ba5eem/claude-skills list
+npx @baseem/claude-skills list
 ```
 
 Options: `--project` / `-p`, `--global` / `-g` (default), `--dir <path>`, `--force` / `-f`.
-Uninstall with `npx @ba5eem/claude-skills uninstall engagement-audit`.
+Uninstall with `npx @baseem/claude-skills uninstall engagement-audit`.
 
 Restart Claude Code after installing so it picks up the new skills.
 
